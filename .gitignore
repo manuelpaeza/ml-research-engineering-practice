@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+.env
+.env.*
+
+# macOS and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Testing and development
+.pytest_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Machine learning artifacts
+checkpoints/
+outputs/
+runs/
+wandb/
+artifacts/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Downloaded datasets
+/data/
+/datasets/
+
+# Logs
+*.log
